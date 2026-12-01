@@ -1,0 +1,17 @@
+exit=0 seconds=59.780 sha256=13c9c68d1aeee87ce7e3da49e130e7a3cf4de9a741fdec47c9a83269c317a5c6
+[stdout]
+Processing MSCallGraph_0.tar.gz...
+  Valid traceids: 130512, Invalid rows: 0
+Processing MSCallGraph_1.tar.gz...
+  Valid traceids: 133585, Invalid rows: 0
+Processing MSCallGraph_2.tar.gz...
+  Valid traceids: 134777, Invalid rows: 0
+
+COUNTS 15767 395339
+METRIC fraction_gt_40 0.03988222765778231
+
+[stderr]
+
+[verdict]
+15767/395339 = 0.0398822276578; expected [0.1, 1.0]; in_range=False; strictly_above_10pct=False
+
